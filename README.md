@@ -19,6 +19,8 @@
 
 <p align="center"><img src="docs/screenshot-dark.png" alt="Screenshot" width="900"></p>
 
+<p align="center">Projektseite / project page: <a href="https://powerscripting.de/projekte/3d-druck-kostenrechner.html">3D Print Calculator auf powerscripting.de</a></p>
+
 **[Deutsch](#deutsch) · [English](#english)**
 
 ---
