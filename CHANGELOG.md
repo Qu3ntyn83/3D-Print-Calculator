@@ -1,5 +1,12 @@
 # Changelog
 
+## Unveröffentlicht / Unreleased
+
+- Fix: Beim Hinzufügen eines Druckers blockierte das Feld Lebensdauer das Formular (03.11.2026)
+- jsPDF 4.2.1 und aktualisierte Build-Werkzeuge, schließt bekannte Sicherheitslücken
+
+Beides steckt noch nicht im Windows-Installer 1.0.0. / Not yet part of the Windows installer 1.0.0.
+
 ## 1.0.0 – 2026-11-03
 
 Erste Veröffentlichung / First release.

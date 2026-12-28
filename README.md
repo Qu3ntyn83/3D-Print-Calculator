@@ -139,6 +139,8 @@ Wenn dir das Projekt hilft, freue ich mich über einen Kaffee. *If this project 
 
 ## Lizenz / License
 
+Änderungen / Changes: [CHANGELOG](CHANGELOG.md) · Schwachstellen / Security: [SECURITY.md](SECURITY.md)
+
 MIT © Torsten Weise · [#Powerscripting](https://powerscripting.de)
 
 Die PDF-Angebote nutzen IBM Plex Sans (SIL Open Font License 1.1, siehe `src/assets/fonts/OFL.txt`).
