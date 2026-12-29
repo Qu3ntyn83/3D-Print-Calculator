@@ -1,6 +1,6 @@
 {
   "name": "3d-print-calculator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Kostenrechner und Angebotsersteller für den 3D-Druck – Webapp (Docker) und Windows-App",
   "private": true,
   "type": "module",
